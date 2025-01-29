@@ -1,4 +1,4 @@
-### [Overcast Lore Repository](https://github.com/OmegawSquareBrackets/Hyperion/wiki)
+### [Hyperion Lore Repository](https://github.com/OmegawSquareBrackets/Hyperion/wiki)
 * **Factions**
   * [ICF](ICF)
   * [WMC](WMC)

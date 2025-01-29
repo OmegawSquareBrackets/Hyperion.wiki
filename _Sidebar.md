@@ -6,7 +6,7 @@
   * [FTL](FTL)
 
 * **Guilds**
-  * [FTL](FTL)
+  * [ECT](ECT)
 * **Locations**
 * **Notable Events (Timeline Order)**
   * Hyperion Expanse

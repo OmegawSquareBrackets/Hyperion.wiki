@@ -1,1 +1,3 @@
-Welcome to the Event-Horizons wiki!
+Welcome to the Hyperion Wiki
+
+
